@@ -1,0 +1,19 @@
+# tenant-balance-autorecharge
+
+> A focused Python service that keeps SaaS tenants running with automatic recharge and owner email notices.
+
+## What this repository proves
+
+User outcome: A small, runnable balance decision for a multi-tenant SaaS service.
+Use case: auto-topup-saas
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: account.balance, account.autorecharge.configure, account.budget.set, account.keys.create, account.keys.rotate, account.keys.revoke, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_balance_guard.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
